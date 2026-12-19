@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="99a361c3-e2f1-433c-9f1d-222bf8d83707" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/tarefas_api/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tarefas_api/main.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tarefas_api/models.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tarefas_api/router_tarefas.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tarefas_api/router_usuarios.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tarefas_api/storage.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gerenciador_despesas.py" beforeDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Python Script" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="HighlightingSettingsPerFile">
+    <setting file="file://$PROJECT_DIR$/aula17b.py" root0="FORCE_HIGHLIGHTING" />
+  </component>
+  <component name="ProblemsViewState">
+    <option name="selectedTabId" value="CurrentFile" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 6
+}</component>
+  <component name="ProjectId" id="2puE6GSpiw8eWywqbhK9QVw2o9D" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Python tests.Python tests in test_treinos.py.executor&quot;: &quot;Run&quot;,
+    &quot;Python..executor&quot;: &quot;Run&quot;,
+    &quot;Python.00.executor&quot;: &quot;Run&quot;,
+    &quot;Python.14a.executor&quot;: &quot;Run&quot;,
+    &quot;Python.Aprendendo a pilotar uma moto.executor&quot;: &quot;Run&quot;,
+    &quot;Python.Aula12.executor&quot;: &quot;Run&quot;,
+    &quot;Python.Facul.executor&quot;: &quot;Run&quot;,
+    &quot;Python.First.executor&quot;: &quot;Run&quot;,
+    &quot;Python.IF aula12.executor&quot;: &quot;Run&quot;,
+    &quot;Python.Madlibs.executor&quot;: &quot;Run&quot;,
+    &quot;Python.PDF.executor&quot;: &quot;Run&quot;,
+    &quot;Python.POO.executor&quot;: &quot;Run&quot;,
+    &quot;Python.Steanlit.executor&quot;: &quot;Run&quot;,
+    &quot;Python.app.executor&quot;: &quot;Run&quot;,
+    &quot;Python.aula 06a.executor&quot;: &quot;Run&quot;,
+    &quot;Python.aula.executor&quot;: &quot;Run&quot;,
+    &quot;Python.aula06b.executor&quot;: &quot;Run&quot;,
+    &quot;Python.aula07b.executor&quot;: &quot;Run&quot;,
+    &quot;Python.aula08a.executor&quot;: &quot;Run&quot;,
+    &quot;Python.aula08b.executor&quot;: &quot;Run&quot;,
+    &quot;Python.aula09.executor&quot;: &quot;Run&quot;,
+    &quot;Python.aula09a.executor&quot;: &quot;Run&quot;,
+    &quot;Python.aula09b.executor&quot;: &quot;Run&quot;,
+    &quot;Python.aula1.executor&quot;: &quot;Run&quot;,
+    &quot;Python.aula10b.executor&quot;: &quot;Run&quot;,
+    &quot;Python.aula11a.executor&quot;: &quot;Run&quot;,
+    &quot;Python.aula11b.executor&quot;: &quot;Run&quot;,
+    &quot;Python.aula12b.executor&quot;: &quot;Run&quot;,
+    &quot;Python.aula13.executor&quot;: &quot;Run&quot;,
+    &quot;Python.aula14b.executor&quot;: &quot;Run&quot;,
+    &quot;Python.aula15.executor&quot;: &quot;Run&quot;,
+    &quot;Python.aula16.executor&quot;: &quot;Run&quot;,
+    &quot;Python.aula16b.executor&quot;: &quot;Run&quot;,
+    &quot;Python.aula17a.executor&quot;: &quot;Run&quot;,
+    &quot;Python.aula17b.executor&quot;: &quot;Run&quot;,
+    &quot;Python.aula2.executor&quot;: &quot;Run&quot;,
+    &quot;Python.aula3.executor&quot;: &quot;Run&quot;,
+    &quot;Python.aula4.executor&quot;: &quot;Run&quot;,
+    &quot;Python.aula44.executor&quot;: &quot;Run&quot;,
+    &quot;Python.aula5.executor&quot;: &quot;Run&quot;,
+    &quot;Python.aula6.executor&quot;: &quot;Run&quot;,
+    &quot;Python.aula7.executor&quot;: &quot;Run&quot;,
+    &quot;Python.aula8.executor&quot;: &quot;Run&quot;,
+    &quot;Python.calculadora.executor&quot;: &quot;Run&quot;,
+    &quot;Python.canal.executor&quot;: &quot;Run&quot;,
+    &quot;Python.database.executor&quot;: &quot;Run&quot;,
+    &quot;Python.desafio_01.executor&quot;: &quot;Run&quot;,
+    &quot;Python.example.executor&quot;: &quot;Run&quot;,
+    &quot;Python.facul2.executor&quot;: &quot;Run&quot;,
+    &quot;Python.firstagain.executor&quot;: &quot;Run&quot;,
+    &quot;Python.gerenciador_despesas.executor&quot;: &quot;Run&quot;,
+    &quot;Python.imagem.executor&quot;: &quot;Run&quot;,
+    &quot;Python.let.executor&quot;: &quot;Run&quot;,
+    &quot;Python.main.executor&quot;: &quot;Run&quot;,
+    &quot;Python.models.executor&quot;: &quot;Run&quot;,
+    &quot;Python.pratica_sql.executor&quot;: &quot;Run&quot;,
+    &quot;Python.sql.executor&quot;: &quot;Run&quot;,
+    &quot;Python.storage.executor&quot;: &quot;Run&quot;,
+    &quot;Python.streamlit.executor&quot;: &quot;Run&quot;,
+    &quot;Python.teste.executor&quot;: &quot;Run&quot;,
+    &quot;Python.validacoes.executor&quot;: &quot;Run&quot;,
+    &quot;Python.video.executor&quot;: &quot;Run&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
+    &quot;ignore.virus.scanning.warn.message&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;C:/git_pratica&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;com.jetbrains.python.configuration.PyActiveSdkModuleConfigurable&quot;
+  },
+  &quot;keyToStringList&quot;: {
+    &quot;com.intellij.ide.scratch.ScratchImplUtil$2/New Scratch File&quot;: [
+      &quot;Python&quot;
+    ]
+  }
+}</component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="C:\Users\Home\PycharmProjects\Pythontest" />
+    </key>
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\Home\PycharmProjects\Pythontest\tarefas_api" />
+      <recent name="C:\Users\Home\PycharmProjects\Pythontest" />
+      <recent name="C:\Users\Home\PycharmProjects\Pythontest\meu_projeto\utilidades" />
+    </key>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-python-sdk-fb887030ada0-aa17d162503b-com.jetbrains.pycharm.community.sharedIndexes.bundled-PC-243.21565.199" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="99a361c3-e2f1-433c-9f1d-222bf8d83707" name="Changes" comment="" />
+      <created>1733607384261</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1733607384261</updated>
+    </task>
+    <servers />
+  </component>
+</project>
